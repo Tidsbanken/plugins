@@ -1,12 +1,13 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tidsbanken-support",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Finn svar i Tidsbankens supportsenter: veiledninger, feilsøking og oppsett, med lenke til kilden.",
   "author": {
     "name": "Tidsbanken AS",
     "email": "support@tidsbanken.no"
   },
+  "license": "MIT",
   "extensions": {
     "com.openai": {
       "auth": {
