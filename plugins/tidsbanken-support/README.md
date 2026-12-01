@@ -15,7 +15,7 @@ Pluginen krever ingen innlogging. Den ser bare de offentlige hjelpeartiklene, ik
 2. Velg **Add → Upload plugin**, og last opp zip-filen med pluginen.
 3. Åpne pluginen, gå til **Connectors** og koble til «tidsbanken-support».
 
-I Claude Code: `/plugin marketplace add <repoet>` og deretter `/plugin install tidsbanken-support@tidsbanken-plugins`.
+I Claude Code: `/plugin marketplace add Tidsbanken/plugins` og deretter `/plugin install tidsbanken-support@tidsbanken-plugins`.
 
 ## Trenger du hjelp av et menneske?
 
