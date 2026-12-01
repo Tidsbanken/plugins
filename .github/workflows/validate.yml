@@ -1,0 +1,65 @@
+name: Validate
+
+on:
+  pull_request:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate manifests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Claude Code
+        run: |
+          curl -fsSL https://claude.ai/install.sh | bash
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      - name: Validate plugin catalogues, metadata and formats
+        run: node scripts/validate-plugins.mjs
+
+      - name: Build the plugins
+        run: scripts/build.sh
+
+  version:
+    name: Check version bump
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Require version bump for changed plugins
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          failed=0
+          for plugin in plugins/*/; do
+            plugin=${plugin%/}
+            manifest="$plugin/.claude-plugin/plugin.json"
+
+            if git diff --quiet "$BASE_SHA" HEAD -- "$plugin"; then
+              continue
+            fi
+
+            if ! git cat-file -e "$BASE_SHA:$manifest" 2>/dev/null; then
+              echo "$plugin is new, no version bump required"
+              continue
+            fi
+
+            old=$(git show "$BASE_SHA:$manifest" | jq -r .version)
+            new=$(jq -r .version "$manifest")
+            highest=$(printf '%s\n%s\n' "$old" "$new" | sort -V | tail -n 1)
+
+            if [ "$old" = "$new" ] || [ "$highest" != "$new" ]; then
+              echo "::error file=$manifest::$plugin has changed, so its version must be bumped (was $old, is $new)"
+              failed=1
+            else
+              echo "$plugin: $old -> $new"
+            fi
+          done
+          exit $failed
