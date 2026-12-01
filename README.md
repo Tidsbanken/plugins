@@ -2,7 +2,7 @@
   <img src=".github/assets/banner.svg" alt="Tidsbanken plugins for KI-assistenten din" width="100%">
 </p>
 
-Plugins fra [Tidsbanken](https://www.tidsbanken.no) for deg som bruker en KI-assistent som Claude eller ChatGPT. De krever ingen innlogging.
+Plugins fra [Tidsbanken](https://www.tidsbanken.no) for deg som bruker en KI-assistent som Claude eller ChatGPT.
 
 > **Forhåndsversjon.** Pluginen lanseres sammen med Tidsbankens nye supportsenter, og er til utprøving fram til da.
 
@@ -12,9 +12,11 @@ Plugins fra [Tidsbanken](https://www.tidsbanken.no) for deg som bruker en KI-ass
 |---|---|
 | [Tidsbanken Support](plugins/tidsbanken-support) | Finner svar i [Tidsbankens supportsenter](https://support.tidsbanken.net): veiledninger, feilsøking og oppsett, med lenke til kilden |
 
+## Tidsbanken Support
+
 Du spør som vanlig, for eksempel «hvordan overfører jeg ferie til nytt år?» eller «en ansatt får ikke stemplet inn». Assistenten søker i hjelpeartiklene, leser den som passer, og svarer med lenke til artikkelen.
 
-## Dette får assistenten, og dette får den ikke
+Pluginen krever ingen innlogging.
 
 - **Bare det som er åpent.** Assistenten får de samme hjelpeartiklene som alle kan lese i supportsenteret.
 - **Ingen tilgang til dataene deres.** Den ser ikke bedriftens oppsett, ansatte eller timer, og kan ikke endre noe i Tidsbanken.
