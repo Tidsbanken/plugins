@@ -1,0 +1,48 @@
+name: Release
+
+on:
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+concurrency: release
+
+jobs:
+  release:
+    name: Release new versions
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build the plugins
+        run: scripts/build.sh
+
+      - name: Release each version that has no release yet
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for manifest in plugins/*/.claude-plugin/plugin.json; do
+            name=$(jq -r .name "$manifest")
+            version=$(jq -r .version "$manifest")
+            tag="$name-v$version"
+
+            if gh release view "$tag" > /dev/null 2>&1; then
+              echo "$tag is already released"
+              continue
+            fi
+
+            # A build that talks to the test environment must never be what "latest" points at.
+            flags=()
+            if grep -qs sandkasse "plugins/$name/.mcp.json"; then
+              flags+=(--prerelease)
+            fi
+
+            gh release create "$tag" "dist/$name-$version.zip" \
+              --target "$GITHUB_SHA" \
+              --title "$(jq -r '.displayName // .name' "$manifest") $version" \
+              --generate-notes "${flags[@]}"
+          done
