@@ -1,7 +1,7 @@
 {
   "name": "tidsbanken-support",
   "displayName": "Tidsbanken Support",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Finn svar i Tidsbankens supportsenter: veiledninger, feilsøking og oppsett, med lenke til kilden.",
   "author": {
     "name": "Tidsbanken AS",
@@ -10,5 +10,6 @@
   },
   "homepage": "https://support.tidsbanken.net",
   "license": "MIT",
+  "privacyPolicyUrl": "https://github.com/Tidsbanken/plugins/blob/master/plugins/tidsbanken-support/PRIVACY.md",
   "keywords": ["tidsbanken", "support", "timeregistrering", "vaktplan", "lønn"]
 }
