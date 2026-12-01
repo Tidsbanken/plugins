@@ -21,6 +21,10 @@ I Claude Code: `/plugin marketplace add Tidsbanken/plugins` og deretter `/plugin
 
 Kundeservice: support@tidsbanken.no eller 55 27 37 00, hverdager 08–16.
 
+## Personvern
+
+Pluginen krever ingen innlogging og gir oss ikke innsikt i eller tilgang til samtalene dine. Se [personvernerklæringen](PRIVACY.md).
+
 ## Lisens
 
 Pluginen er lisensiert under [MIT](LICENSE). Navnet Tidsbanken og Tidsbankens logoer er varemerker som tilhører Tidsbanken AS, og er ikke omfattet av lisensen.
