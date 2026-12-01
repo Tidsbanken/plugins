@@ -1,0 +1,13 @@
+{
+  "name": "tidsbanken-support",
+  "displayName": "Tidsbanken Support",
+  "version": "0.1.0",
+  "description": "Finn svar i Tidsbankens supportsenter: veiledninger, feilsøking og oppsett, med lenke til kilden.",
+  "author": {
+    "name": "Tidsbanken AS",
+    "email": "support@tidsbanken.no",
+    "url": "https://www.tidsbanken.no"
+  },
+  "homepage": "https://support.tidsbanken.net",
+  "keywords": ["tidsbanken", "support", "timeregistrering", "vaktplan", "lønn"]
+}

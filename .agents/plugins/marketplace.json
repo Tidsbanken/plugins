@@ -1,0 +1,20 @@
+{
+  "name": "tidsbanken-plugins",
+  "interface": {
+    "displayName": "Tidsbanken"
+  },
+  "plugins": [
+    {
+      "name": "tidsbanken-support",
+      "source": {
+        "source": "local",
+        "path": "./plugins/tidsbanken-support"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

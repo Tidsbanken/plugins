@@ -1,0 +1,15 @@
+{
+  "name": "tidsbanken-plugins",
+  "description": "Plugins fra Tidsbanken for deg som bruker en KI-assistent",
+  "owner": {
+    "name": "Tidsbanken AS",
+    "email": "support@tidsbanken.no"
+  },
+  "plugins": [
+    {
+      "name": "tidsbanken-support",
+      "source": "./plugins/tidsbanken-support",
+      "description": "Finn svar i Tidsbankens supportsenter: veiledninger, feilsøking og oppsett"
+    }
+  ]
+}

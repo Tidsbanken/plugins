@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tidsbanken-support",
+  "version": "0.1.0",
+  "description": "Finn svar i Tidsbankens supportsenter: veiledninger, feilsøking og oppsett, med lenke til kilden.",
+  "author": {
+    "name": "Tidsbanken AS",
+    "email": "support@tidsbanken.no"
+  },
+  "extensions": {
+    "com.openai": {
+      "auth": {
+        "type": "none"
+      },
+      "interface": {
+        "displayName": "Tidsbanken Support",
+        "shortDescription": "Svar fra Tidsbankens supportsenter",
+        "longDescription": "Søker i hjelpeartiklene i Tidsbankens supportsenter og svarer ut fra dem, med lenke til kilden. For ansatte, ledere og administratorer som bruker Tidsbanken til timer, vakter, fravær og lønnsgrunnlag.",
+        "developerName": "Tidsbanken AS",
+        "category": "Productivity",
+        "capabilities": [],
+        "websiteURL": "https://support.tidsbanken.net",
+        "defaultPrompt": [
+          "Hvordan overfører jeg ferie til nytt år i Tidsbanken?",
+          "En ansatt får ikke stemplet inn. Hva kan være galt?"
+        ]
+      }
+    }
+  }
+}
