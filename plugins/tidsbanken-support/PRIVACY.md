@@ -1,11 +1,30 @@
-# Personvern for Tidsbanken Support
+# Privacy statement for Tidsbanken Support
 
-Pluginen kobler KI-assistenten din til [Tidsbankens supportsenter](https://support.tidsbanken.net) og til det som ligger åpent på [tidsbanken.no](https://www.tidsbanken.no). Den krever ingen innlogging, og vi prøver ikke å finne ut hvem du er.
+The plugin connects your AI assistant to [Tidsbanken's support centre](https://support.tidsbanken.net) and to what is public on [tidsbanken.no](https://www.tidsbanken.no). It requires no sign-in, and we do not try to find out who you are.
 
-Pluginen lar assistenten søke i supportsenteret og på tidsbanken.no, og hente artikler og sider derfra. Søkene behandles på samme måte som når du søker der selv. **Pluginen gir oss ikke innsikt i eller tilgang til samtalene dine.** Samtalene ligger hos leverandøren av assistenten, og der gjelder leverandørens egne vilkår.
+The plugin lets the assistant search the support centre and tidsbanken.no, and read articles and pages from there. The searches are handled the same way as when you search there yourself. **The plugin does not give us insight into or access to your conversations.** Your conversations stay with the provider of your assistant, where the provider's own terms apply.
 
-Som andre nettjenester fører vi driftslogger og enkel statistikk over søk. Formålet er å drifte tjenesten og forbedre innholdet. Søkestatistikk slettes etter ett år, og driftslogger etter 90 dager.
+## What we collect
 
-Unngå navn og andre personopplysninger i det du ber assistenten søke etter.
+- **Searches and requests:** what the assistant searches for, and which articles and pages it reads.
+- **Technical data:** such as IP address, the time of the request and the name of the assistant application.
 
-Tjenesten drives av Tidsbanken AS. Spørsmål om personvern kan sendes til [support@tidsbanken.no](mailto:support@tidsbanken.no). Supportsenteret har sin egen side om [personvern](https://support.tidsbanken.net/personvern).
+We do not ask for your name, e-mail address or anything else about you. Avoid names and other personal data in what you ask the assistant to search for. Searches that contain an e-mail address or a number of four digits or more are left out of the search statistics.
+
+## Why we collect it
+
+To run the service and keep it available to everyone, and to improve the help articles. Like other web services, we keep operational logs and simple statistics of searches for this.
+
+## Who receives it
+
+We do not sell the data. It is shared only with the suppliers that run the service for us: Microsoft Azure (hosting and operational logs), Typesense (search in the help articles) and HubSpot (search on tidsbanken.no).
+
+## How long we keep it
+
+Search statistics are deleted after one year, and operational logs after 90 days.
+
+## Your choices
+
+You can disconnect or remove the plugin in your assistant at any time. You can ask for access to, or deletion of, data about you by writing to [support@tidsbanken.no](mailto:support@tidsbanken.no).
+
+The service is run by Tidsbanken AS, Norway. Questions about privacy can be sent to [support@tidsbanken.no](mailto:support@tidsbanken.no).

@@ -20,7 +20,7 @@ Pluginen krever ingen innlogging.
 - **Ingen tilgang til dataene deres.** Den ser ikke bedriftens oppsett, ansatte eller timer, og kan ikke endre noe i Tidsbanken.
 - **Sjekk kilden.** En KI-assistent kan ta feil. Svaret skal ha lenke til artikkelen, så du kan kontrollere det.
 
-Se også pluginens [personvernerklæring](plugins/tidsbanken-support/PRIVACY.md).
+Se også pluginens [personvernerklæring](plugins/tidsbanken-support/PRIVACY.md) (på engelsk).
 
 ## Installasjon
 
