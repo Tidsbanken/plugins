@@ -9,7 +9,7 @@
     {
       "name": "tidsbanken-support",
       "source": "./plugins/tidsbanken-support",
-      "description": "Finn svar i Tidsbankens supportsenter: veiledninger, feilsøking og oppsett"
+      "description": "Finn svar i Tidsbankens supportsenter og på tidsbanken.no: veiledninger, feilsøking, nyheter, webinarer og integrasjoner"
     }
   ]
 }
