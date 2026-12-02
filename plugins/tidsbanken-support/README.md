@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Tidsbanken plugins for KI-assistenten din, med logoen til Tidsbankens supportsenter" width="100%">
+</p>
+
 # Tidsbanken Support
 
 Lar KI-assistenten din finne svar i [Tidsbankens supportsenter](https://support.tidsbanken.net) og på [tidsbanken.no](https://www.tidsbanken.no). Du spør som vanlig, for eksempel «hvordan overfører jeg ferie til nytt år?», «en ansatt får ikke stemplet inn» eller «hva er nytt i Tidsbanken?», og assistenten søker, leser det som passer, og svarer med lenke til kilden.
