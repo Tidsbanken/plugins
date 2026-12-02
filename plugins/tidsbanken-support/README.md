@@ -1,13 +1,14 @@
 # Tidsbanken Support
 
-Lar KI-assistenten din finne svar i [Tidsbankens supportsenter](https://support.tidsbanken.net). Du spør som vanlig, for eksempel «hvordan overfører jeg ferie til nytt år?» eller «en ansatt får ikke stemplet inn», og assistenten søker i hjelpeartiklene, leser den som passer, og svarer med lenke til kilden.
+Lar KI-assistenten din finne svar i [Tidsbankens supportsenter](https://support.tidsbanken.net) og på [tidsbanken.no](https://www.tidsbanken.no). Du spør som vanlig, for eksempel «hvordan overfører jeg ferie til nytt år?», «en ansatt får ikke stemplet inn» eller «hva er nytt i Tidsbanken?», og assistenten søker, leser det som passer, og svarer med lenke til kilden.
 
-Pluginen krever ingen innlogging. Den ser bare de offentlige hjelpeartiklene, ikke bedriftens oppsett, ansatte eller timer.
+Pluginen krever ingen innlogging. Den ser bare det som er åpent for alle, altså hjelpeartiklene og tidsbanken.no, ikke bedriftens oppsett, ansatte eller timer.
 
 ## Innhold
 
-- **Kobling til supportsenteret:** søk i artiklene og les dem som tekst.
-- **Ferdigheten «tidsbanken-hjelp»:** lærer assistenten å søke riktig, følge artikkelens steg og henvise til kundeservice når artiklene ikke gir svaret.
+- **Kobling til supportsenteret:** søk i hjelpeartiklene og les dem som tekst.
+- **Kobling til tidsbanken.no:** siste nytt fra endringsbloggen, kommende webinarer med påmelding, oversikten over integrasjoner og søk på nettsiden.
+- **Ferdigheten «tidsbanken-hjelp»:** lærer assistenten å velge riktig kilde, søke riktig, følge artikkelens steg og henvise til kundeservice når den ikke finner svaret.
 
 ## Legg den til i Claude
 
