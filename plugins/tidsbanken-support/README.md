@@ -28,7 +28,7 @@ Kundeservice: support@tidsbanken.no eller 55 27 37 00, hverdager 08–16.
 
 ## Personvern
 
-Pluginen krever ingen innlogging og gir oss ikke innsikt i eller tilgang til samtalene dine. Se [personvernerklæringen](PRIVACY.md).
+Pluginen krever ingen innlogging og gir oss ikke innsikt i eller tilgang til samtalene dine. Se [personvernerklæringen](PRIVACY.md) og [vilkårene](TERMS.md).
 
 ## Lisens
 

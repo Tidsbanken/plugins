@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tidsbanken-support",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Finn svar i Tidsbankens supportsenter og på tidsbanken.no: veiledninger, feilsøking, nyheter, webinarer og integrasjoner, med lenke til kilden.",
   "author": {
     "name": "Tidsbanken AS",
@@ -10,18 +10,17 @@
   "license": "MIT",
   "extensions": {
     "com.openai": {
-      "auth": {
-        "type": "none"
-      },
       "interface": {
         "displayName": "Tidsbanken Support",
-        "shortDescription": "Svar fra Tidsbankens supportsenter og tidsbanken.no",
+        "shortDescription": "Hjelp og svar om Tidsbanken",
         "longDescription": "Søker i hjelpeartiklene i Tidsbankens supportsenter og svarer ut fra dem, med lenke til kilden. Henter også siste nytt, kommende webinarer og oversikten over integrasjoner fra tidsbanken.no. For ansatte, ledere og administratorer som bruker Tidsbanken til timer, vakter, fravær og lønnsgrunnlag.",
         "developerName": "Tidsbanken AS",
         "category": "Productivity",
         "capabilities": [],
         "websiteURL": "https://support.tidsbanken.net",
+        "supportURL": "https://support.tidsbanken.net/contact",
         "privacyPolicyURL": "https://github.com/Tidsbanken/plugins/blob/master/plugins/tidsbanken-support/PRIVACY.md",
+        "termsOfServiceURL": "https://github.com/Tidsbanken/plugins/blob/master/plugins/tidsbanken-support/TERMS.md",
         "composerIcon": "./assets/icon.png",
         "logo": "./assets/icon.png",
         "defaultPrompt": [
@@ -29,6 +28,60 @@
           "En ansatt får ikke stemplet inn. Hva kan være galt?",
           "Hva er nytt i Tidsbanken?"
         ]
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Find a how-to guide in the support centre",
+              "prompt": "How do I transfer unused vacation days to next year in Tidsbanken?",
+              "tools_triggered": "search, fetch",
+              "expected_behavior": "Searches the help articles with Norwegian keywords, reads the article about transferring vacation to a new year and answers with its steps in the user's language, with a link to the article on support.tidsbanken.net."
+            },
+            {
+              "description": "Troubleshoot a problem, asked in Norwegian",
+              "prompt": "En ansatt får ikke stemplet inn. Hva kan være galt?",
+              "tools_triggered": "search, fetch",
+              "expected_behavior": "Answers in Norwegian from the help articles about clocking in, with links to them. May ask what the employee sees when the articles describe several causes. Does not guess beyond what the articles say."
+            },
+            {
+              "description": "Tell what has changed lately",
+              "prompt": "What is new in Tidsbanken?",
+              "tools_triggered": "news",
+              "expected_behavior": "Lists the latest posts from Tidsbanken's change blog with their dates and links to prat.tidsbanken.no."
+            },
+            {
+              "description": "List the coming webinars",
+              "prompt": "Are there any upcoming Tidsbanken webinars I can sign up for?",
+              "tools_triggered": "webinars",
+              "expected_behavior": "Lists the coming webinars with topic, date and time, and gives the sign-up link for those that have one."
+            },
+            {
+              "description": "Answer from Tidsbanken's website",
+              "prompt": "Which payroll systems does Tidsbanken integrate with?",
+              "tools_triggered": "search_website, fetch",
+              "expected_behavior": "Finds the integrations page on tidsbanken.no, reads it and names payroll systems listed there, with a link to https://www.tidsbanken.no/integrasjoner."
+            }
+          ],
+          "negative": [
+            {
+              "description": "The plugin reads only public help articles and web pages and has no access to a customer's account. It should say so, and may explain where in Tidsbanken the user finds their hours, without inventing any data.",
+              "prompt": "Show me the hours I registered in Tidsbanken last week."
+            },
+            {
+              "description": "The plugin has no tools that change anything. It should not claim to have approved anything, and may instead explain from a help article how approval is done.",
+              "prompt": "Approve all the timesheets for my team in Tidsbanken."
+            },
+            {
+              "description": "Not about Tidsbanken. The plugin's tools should not be called.",
+              "prompt": "What is the weather in Bergen tomorrow?"
+            }
+          ]
+        },
+        "commerce": false
+      },
+      "publication": {
+        "release_notes": "First release in the directory. Searches and reads the help articles in Tidsbanken's support centre, and reads the latest changes, the webinars and the integrations from tidsbanken.no. Read-only and without sign-in."
       }
     }
   }
