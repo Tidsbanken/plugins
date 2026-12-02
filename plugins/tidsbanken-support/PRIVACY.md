@@ -2,7 +2,7 @@
 
 The plugin connects your AI assistant to [Tidsbanken's support centre](https://support.tidsbanken.net) and to what is public on [tidsbanken.no](https://www.tidsbanken.no). It requires no sign-in, and we do not try to find out who you are.
 
-The plugin lets the assistant search the support centre and tidsbanken.no, and read articles and pages from there. The searches are handled the same way as when you search there yourself. **The plugin does not give us insight into or access to your conversations.** Your conversations stay with the provider of your assistant, where the provider's own terms apply.
+The plugin lets the assistant search the support centre and read articles from there, and read pages from tidsbanken.no. The searches are handled the same way as when you search there yourself. **The plugin does not give us insight into or access to your conversations.** Your conversations stay with the provider of your assistant, where the provider's own terms apply.
 
 ## What we collect
 
@@ -17,7 +17,7 @@ To run the service and keep it available to everyone, and to improve the help ar
 
 ## Who receives it
 
-We do not sell the data. It is shared only with the suppliers that run the service for us: Microsoft Azure (hosting and operational logs), Typesense (search in the help articles) and HubSpot (search on tidsbanken.no).
+We do not sell the data. It is shared only with the suppliers that run the service for us: Microsoft Azure (hosting and operational logs) and Typesense (search in the help articles).
 
 ## How long we keep it
 

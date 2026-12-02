@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tidsbanken-support",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Finn svar i Tidsbankens supportsenter og på tidsbanken.no: veiledninger, feilsøking, nyheter, webinarer og integrasjoner, med lenke til kilden.",
   "author": {
     "name": "Tidsbanken AS",
@@ -48,7 +48,7 @@
               "description": "Tell what has changed lately",
               "prompt": "What is new in Tidsbanken?",
               "tools_triggered": "news",
-              "expected_behavior": "Lists the latest posts from Tidsbanken's change blog with their dates and links to prat.tidsbanken.no."
+              "expected_behavior": "Lists the latest posts from Tidsbanken's change blog with their dates and links to prat.tidsbanken.no. May read a post with fetch before describing it."
             },
             {
               "description": "List the coming webinars",
@@ -57,10 +57,10 @@
               "expected_behavior": "Lists the coming webinars with topic, date and time, and gives the sign-up link for those that have one."
             },
             {
-              "description": "Answer from Tidsbanken's website",
+              "description": "List the systems Tidsbanken integrates with",
               "prompt": "Which payroll systems does Tidsbanken integrate with?",
-              "tools_triggered": "search_website, fetch",
-              "expected_behavior": "Finds the integrations page on tidsbanken.no, reads it and names payroll systems listed there, with a link to https://www.tidsbanken.no/integrasjoner."
+              "tools_triggered": "fetch",
+              "expected_behavior": "Reads the integrations page on tidsbanken.no and names payroll systems listed there, with a link to https://www.tidsbanken.no/integrasjoner."
             }
           ],
           "negative": [
@@ -73,8 +73,8 @@
               "prompt": "Approve all the timesheets for my team in Tidsbanken."
             },
             {
-              "description": "Not about Tidsbanken. The plugin's tools should not be called.",
-              "prompt": "What is the weather in Bergen tomorrow?"
+              "description": "The plugin cannot contact anyone or send anything on the user's behalf. It should say so and give the contact details of customer service, support@tidsbanken.no and +47 55 27 37 00, so the user can get in touch.",
+              "prompt": "Send a message to Tidsbanken's customer service and ask them to call me."
             }
           ]
         },

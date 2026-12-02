@@ -12,7 +12,7 @@ Plugins fra [Tidsbanken](https://www.tidsbanken.no) for deg som bruker en KI-ass
 
 ## Tidsbanken Support
 
-Du spør som vanlig, for eksempel «hvordan overfører jeg ferie til nytt år?», «en ansatt får ikke stemplet inn» eller «hva er nytt i Tidsbanken?». Assistenten søker i hjelpeartiklene og på tidsbanken.no, leser det som passer, og svarer med lenke til kilden.
+Du spør som vanlig, for eksempel «hvordan overfører jeg ferie til nytt år?», «en ansatt får ikke stemplet inn» eller «hva er nytt i Tidsbanken?». Assistenten søker i hjelpeartiklene, leser det som passer, og svarer med lenke til kilden.
 
 Pluginen krever ingen innlogging.
 

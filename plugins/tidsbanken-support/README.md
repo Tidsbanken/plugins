@@ -11,7 +11,7 @@ Pluginen krever ingen innlogging. Den ser bare det som er åpent for alle, alts�
 ## Innhold
 
 - **Kobling til supportsenteret:** søk i hjelpeartiklene og les dem som tekst.
-- **Kobling til tidsbanken.no:** siste nytt fra endringsbloggen, kommende webinarer med påmelding, oversikten over integrasjoner og søk på nettsiden.
+- **Kobling til tidsbanken.no:** siste nytt fra endringsbloggen, kommende webinarer med påmelding og oversikten over integrasjoner.
 - **Ferdigheten «tidsbanken-hjelp»:** lærer assistenten å velge riktig kilde, søke riktig, følge artikkelens steg og henvise til kundeservice når den ikke finner svaret.
 
 ## Legg den til i Claude
