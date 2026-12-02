@@ -2,7 +2,7 @@
   "mcpServers": {
     "tidsbanken-support": {
       "type": "http",
-      "url": "https://api-support-sandkasse.tidsbanken.net/mcp"
+      "url": "https://api-support.tidsbanken.net/mcp"
     }
   }
 }
