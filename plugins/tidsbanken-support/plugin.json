@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tidsbanken-support",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Finn svar i Tidsbankens supportsenter og på tidsbanken.no: veiledninger, feilsøking, nyheter, webinarer og integrasjoner, med lenke til kilden.",
   "author": {
     "name": "Tidsbanken AS",
@@ -13,9 +13,9 @@
       "interface": {
         "displayName": "Tidsbanken Support",
         "shortDescription": "Hjelp og svar om Tidsbanken",
-        "longDescription": "Søker i hjelpeartiklene i Tidsbankens supportsenter og svarer ut fra dem, med lenke til kilden. Henter også siste nytt, kommende webinarer og oversikten over integrasjoner fra tidsbanken.no. For ansatte, ledere og administratorer som bruker Tidsbanken til timer, vakter, fravær og lønnsgrunnlag.",
+        "longDescription": "Kundestøtte for Tidsbanken, et norsk system for timeregistrering, vaktplanlegging, fravær og lønnsgrunnlag. Søker i hjelpeartiklene i Tidsbankens supportsenter og svarer ut fra dem, med lenke til kilden. Henter også siste nytt, kommende webinarer og oversikten over integrasjoner fra tidsbanken.no. For ansatte, ledere og administratorer i bedrifter som bruker Tidsbanken. Pluginen leser bare det som ligger åpent, og har ikke tilgang til bedriftens data i Tidsbanken.",
         "developerName": "Tidsbanken AS",
-        "category": "Productivity",
+        "category": "Business & Operations",
         "capabilities": [],
         "websiteURL": "https://support.tidsbanken.net",
         "supportURL": "https://support.tidsbanken.net/contact",
