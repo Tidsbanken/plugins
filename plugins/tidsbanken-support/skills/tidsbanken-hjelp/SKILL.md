@@ -1,6 +1,6 @@
 ---
 name: tidsbanken-hjelp
-description: Finner svar i Tidsbankens supportsenter og på tidsbanken.no, og svarer ut fra det som står der, med lenke til kilden. Bruk den når noen spør hvordan noe gjøres i Tidsbanken, hvordan noe settes opp, eller hvorfor noe ikke virker, for eksempel om stempling, timeliste, godkjenning av timer, vaktliste, turnus, fravær, ferie, tidskonto, overtid, lønnsart, lønnseksport, prosjekt, ansatte, tilganger eller innlogging. Bruk den også når noen spør hva som er nytt i Tidsbanken, om webinarer, hvilke integrasjoner som finnes, eller hva Tidsbanken tilbyr. Also use it for questions in English about Tidsbanken (time registration, clocking in, shift planning, absence, payroll export, what is new, integrations).
+description: Finner svar i Tidsbankens supportsenter og på tidsbanken.no, og svarer ut fra det som står der, med lenke til kilden. Bruk den når noen spør hvordan noe gjøres i Tidsbanken, hvordan noe settes opp, eller hvorfor noe ikke virker, for eksempel om stempling, timeliste, godkjenning av timer, vaktliste, turnus, fravær, ferie, tidskonto, overtid, lønnsart, lønnseksport, prosjekt, ansatte, tilganger eller innlogging. Bruk den også når noen spør hva som er nytt i Tidsbanken, om webinarer eller hvilke integrasjoner som finnes. Also use it for questions in English about Tidsbanken (time registration, clocking in, shift planning, absence, payroll export, what is new, integrations).
 ---
 
 # Svar fra Tidsbankens supportsenter
@@ -9,10 +9,9 @@ Tidsbanken er norsk programvare for timeregistrering, vaktplanlegging, fravær o
 
 ## Verktøyene
 
-Koblingen «Tidsbanken Support» gir deg fem verktøy:
+Koblingen «Tidsbanken Support» gir deg fire verktøy:
 
 - `search` søker i hjelpeartiklene i supportsenteret og gir id, tittel, adresse og et utdrag.
-- `search_website` søker på tidsbanken.no og i bloggene: hva Tidsbanken er og tilbyr, moduler, bransjer, integrasjoner og endringer.
 - `news` gir de siste innleggene i endringsbloggen, nyeste først.
 - `webinars` gir de kommende webinarene for kunder, og opptak av tidligere webinarer.
 - `fetch` henter én artikkel eller én side som tekst, ut fra id-en du fikk fra et av de andre verktøyene.
@@ -22,13 +21,13 @@ Finner du ikke verktøyene, er koblingen ikke slått på. Si det til brukeren: d
 ## Velg riktig verktøy
 
 - **Hvordan noe gjøres, eller hvorfor noe ikke virker:** `search`. Hjelpeartiklene er fasiten for hvordan Tidsbanken brukes.
-- **Hva som er nytt eller endret:** `news`. Les innlegget med `fetch` før du beskriver en endring i detalj. Gjelder spørsmålet noe eldre enn de siste innleggene, bruker du `search_website`.
+- **Hva som er nytt eller endret:** `news`. Les innlegget med `fetch` før du beskriver en endring i detalj. Eldre innlegg ligger på https://prat.tidsbanken.no/changeblog.
 - **Webinarer og opplæring:** `webinars`. Gi påmeldingsadressen når webinaret har en. Mangler den, er påmeldingen ikke åpnet ennå. Mangler klokkeslettet, er det ikke satt.
 - **Hvilke systemer Tidsbanken kan kobles til:** hent listen med `fetch` på `https://www.tidsbanken.no/integrasjoner`. Spør brukeren hvordan en integrasjon settes opp eller hvorfor den feiler, søker du i hjelpeartiklene med `search`.
-- **Hva Tidsbanken er og tilbyr, moduler og bransjer:** `search_website`.
-- **Pris:** prisen står ikke på nettsiden. Oppgi aldri et beløp. Vis til siden der brukeren kan be om et tilbud, som du finner med `search_website`.
+- **Hva Tidsbanken er og tilbyr, moduler og bransjer:** det har du ikke verktøy for. Henvis til https://www.tidsbanken.no eller kundeservice.
+- **Pris:** prisen står ikke på nettsiden. Oppgi aldri et beløp, og henvis til kundeservice.
 
-Er du i tvil, begynner du med `search`. Nettsiden er skrevet for dem som vurderer Tidsbanken, og forklarer ikke fremgangsmåter.
+Er du i tvil, begynner du med `search`.
 
 ## Slik søker du
 
@@ -40,7 +39,7 @@ Søket finner ord, ikke mening. Et helt spørsmål gir få eller ingen treff, fo
 - **Prøv igjen med andre ord** før du gir opp: et synonym, entall i stedet for flertall, eller et mer overordnet ord. To eller tre forsøk er vanlig.
 - **Ved feil: søk på ordene i feilmeldingen**, ikke på en omskriving av den.
 
-Rådene gjelder både `search` og `search_website`. Les titlene og utdragene, og hent de én til tre artiklene eller sidene som passer best, med `fetch`. Svar aldri ut fra tittelen eller utdraget alene.
+Les titlene og utdragene, og hent de én til tre artiklene som passer best, med `fetch`. Svar aldri ut fra tittelen eller utdraget alene.
 
 ## Slik svarer du
 
