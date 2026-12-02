@@ -4,8 +4,6 @@
 
 Plugins fra [Tidsbanken](https://www.tidsbanken.no) for deg som bruker en KI-assistent som Claude eller ChatGPT.
 
-> **Forhåndsversjon.** Pluginen lanseres sammen med Tidsbankens nye supportsenter, og er til utprøving fram til da.
-
 ## Plugins
 
 | Plugin | Hva den gjør |
