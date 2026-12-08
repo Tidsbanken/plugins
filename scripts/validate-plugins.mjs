@@ -26,6 +26,11 @@ for (const plugin of folders) {
     same(plugin, 'version', claude.version, portable.version);
     same(plugin, 'description', claude.description, portable.description);
     same(plugin, 'MCP servers', JSON.stringify(servers('.mcp.json')), JSON.stringify(servers('mcp.json')));
+    // The Agent Plugins schema allows nothing else in a server entry, and Codex drops a server that has more.
+    for (const [name, server] of Object.entries(read(`plugins/${plugin}/mcp.json`).mcpServers)) {
+        const extra = Object.keys(server).filter((key) => !['type', 'url', 'headers', 'command', 'args', 'env', 'cwd'].includes(key));
+        if (extra.length) problems.push(`${plugin}: server ${name} in mcp.json has ${extra.join(', ')}, which the schema does not allow`);
+    }
     // The name and the version become the tag and the file name of a release.
     same(plugin, 'folder and name', plugin, claude.name);
     if (!/^\d+\.\d+\.\d+$/.test(claude.version)) problems.push(`${plugin}: version ${claude.version} is not on the form 1.2.3`);
