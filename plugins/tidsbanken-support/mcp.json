@@ -3,14 +3,7 @@
   "mcpServers": {
     "tidsbanken-support": {
       "type": "streamable-http",
-      "url": "https://api-support.tidsbanken.net/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "none"
-          }
-        }
-      }
+      "url": "https://api-support.tidsbanken.net/mcp"
     }
   }
 }
