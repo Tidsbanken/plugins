@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Tidsbanken/support",
+  "title": "Tidsbanken Support",
+  "description": "Search Norwegian Tidsbanken help articles, read product updates and find upcoming webinars.",
+  "version": "1.0.0",
+  "websiteUrl": "https://support.tidsbanken.net",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/Tidsbanken/plugins/master/plugins/tidsbanken-support/assets/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["1024x1024"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api-support.tidsbanken.net/mcp"
+    }
+  ]
+}

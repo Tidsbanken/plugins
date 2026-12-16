@@ -1,0 +1,39 @@
+name: Publish Tidsbanken Support to the MCP Registry
+
+on:
+  push:
+    branches: [master]
+    paths: [mcp-registry/server.json]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: mcp-registry
+
+jobs:
+  publish:
+    if: github.repository == 'Tidsbanken/plugins' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Download and verify the MCP publisher
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl -fsSL --retry 3 -o publisher.tar.gz \
+            https://github.com/modelcontextprotocol/registry/releases/download/v1.8.33/mcp-publisher_linux_amd64.tar.gz
+          echo "826bc9bcb14468966d32860c3009b1f47457ada2a07315d33e7a48efebb423d2  publisher.tar.gz" | sha256sum --check
+          tar -xzf publisher.tar.gz mcp-publisher
+
+      - name: Validate and publish the server
+        working-directory: mcp-registry
+        run: |
+          "$RUNNER_TEMP/mcp-publisher" validate
+          "$RUNNER_TEMP/mcp-publisher" login github-oidc
+          "$RUNNER_TEMP/mcp-publisher" publish --skip-existing
