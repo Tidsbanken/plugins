@@ -47,3 +47,9 @@ Når en ny versjon kommer inn i `master`, bygges pluginen og legges ut under [Re
 En plugin som peker på testmiljøet (sandkasse), gis ut som forhåndsversjon. Da er «latest» alltid en versjon som peker på det ekte supportsenteret.
 
 `scripts/build.sh` bygger de samme zip-filene lokalt i `dist/`. Den tar med det som er committet, ikke ulagrede endringer.
+
+## MCP Registry
+
+[`mcp-registry/server.json`](mcp-registry/server.json) beskriver den offentlige MCP-serveren til Tidsbanken Support. Oppføringen har egen versjon. Øk den når du endrer oppføringen. Endringer i pluginen alene krever ingen ny publisering i registeret.
+
+Kjør `mcp-publisher validate mcp-registry/server.json` for å sjekke oppføringen. Når filen endres på `master`, publiserer [GitHub Actions](.github/workflows/mcp-registry.yml) den med [GitHub OIDC](https://modelcontextprotocol.io/registry/github-actions). Ved feil kan du kjøre jobben på nytt fra `master`. En identisk aktiv versjon hoppes over.
