@@ -55,10 +55,10 @@ En plugin som peker på testmiljøet (sandkasse), gis ut som forhåndsversjon. D
 Bruk zip-filen fra GitHub Releases eller bygg den lokalt med `scripts/build.sh` etter commit. Kjør deretter pakkeskriptet med Python 3.9 eller nyere. Bytt ut versjonsnummeret ved neste utgivelse.
 
 ```sh
-python3 scripts/build-openai.py dist/tidsbanken-support-1.0.7.zip
+python3 scripts/build-openai.py dist/tidsbanken-support-1.0.8.zip
 ```
 
-Last opp `dist/tidsbanken-support-1.0.7-openai.zip` i utviklerportalen. Skriptet tilpasser manifestet og MCP-oppsettet til OpenAI og beholder originalfilen til Claude. Det stopper hvis MCP-serveren avviker fra produksjonsoppsettet.
+Last opp `dist/tidsbanken-support-1.0.8-openai.zip` i utviklerportalen. Skriptet tilpasser manifestet og MCP-oppsettet til OpenAI og beholder originalfilen til Claude. Det stopper hvis MCP-serveren avviker fra produksjonsoppsettet.
 
 ## MCP Registry
 

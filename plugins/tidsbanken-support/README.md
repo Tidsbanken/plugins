@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Tidsbanken plugins for KI-assistenten din, med logoen til Tidsbankens supportsenter" width="100%">
+  <img src="https://raw.githubusercontent.com/Tidsbanken/plugins/master/.github/assets/banner-support.svg" alt="Tidsbanken plugins for KI-assistenten din, med logoen til Tidsbankens supportsenter" width="100%">
 </p>
 
 # Tidsbanken Support
