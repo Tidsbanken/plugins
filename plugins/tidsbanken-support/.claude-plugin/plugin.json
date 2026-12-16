@@ -1,7 +1,7 @@
 {
   "name": "tidsbanken-support",
   "displayName": "Tidsbanken Support",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "description": "Finn svar i Tidsbankens supportsenter og på tidsbanken.no: veiledninger, feilsøking, nyheter, webinarer og integrasjoner, med lenke til kilden.",
   "author": {
     "name": "Tidsbanken AS",
@@ -9,6 +9,10 @@
     "url": "https://www.tidsbanken.no"
   },
   "homepage": "https://support.tidsbanken.net",
+  "repository": "https://github.com/Tidsbanken/plugins",
+  "supportUrl": "https://support.tidsbanken.net/contact",
+  "documentationUrl": "https://github.com/Tidsbanken/plugins/tree/master/plugins/tidsbanken-support",
+  "termsOfServiceUrl": "https://github.com/Tidsbanken/plugins/blob/master/plugins/tidsbanken-support/TERMS.md",
   "license": "MIT",
   "privacyPolicyUrl": "https://github.com/Tidsbanken/plugins/blob/master/plugins/tidsbanken-support/PRIVACY.md",
   "keywords": ["tidsbanken", "support", "timeregistrering", "vaktplan", "lønn", "integrasjoner", "webinarer"]
