@@ -13,6 +13,7 @@ plugins/<navn>/                    Én mappe per plugin
   plugin.json                      Oppsett og versjon for ChatGPT og Codex
   mcp.json                         MCP-servere for ChatGPT og Codex
   skills/<navn>/SKILL.md           Ferdigheter, felles for alle verktøy
+docs/admin-setup.md                Veiledning for administratorer, lenket fra Claudes katalog. Ikke flytt den
 scripts/validate-plugins.mjs       Kontroll av kataloger og oppsett
 scripts/build.sh                   Bygger zip-filene
 scripts/build-openai.py            Lager opplastingsfilen til OpenAI
