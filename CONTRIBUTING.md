@@ -15,6 +15,7 @@ plugins/<navn>/                    Én mappe per plugin
   skills/<navn>/SKILL.md           Ferdigheter, felles for alle verktøy
 scripts/validate-plugins.mjs       Kontroll av kataloger og oppsett
 scripts/build.sh                   Bygger zip-filene
+scripts/build-openai.py            Lager opplastingsfilen til OpenAI
 ```
 
 ## Endringer
@@ -47,6 +48,16 @@ Når en ny versjon kommer inn i `master`, bygges pluginen og legges ut under [Re
 En plugin som peker på testmiljøet (sandkasse), gis ut som forhåndsversjon. Da er «latest» alltid en versjon som peker på det ekte supportsenteret.
 
 `scripts/build.sh` bygger de samme zip-filene lokalt i `dist/`. Den tar med det som er committet, ikke ulagrede endringer.
+
+## Innsending til OpenAI
+
+Bruk zip-filen fra GitHub Releases eller bygg den lokalt med `scripts/build.sh` etter commit. Kjør deretter pakkeskriptet med Python 3.9 eller nyere. Bytt ut versjonsnummeret ved neste utgivelse.
+
+```sh
+python3 scripts/build-openai.py dist/tidsbanken-support-1.0.7.zip
+```
+
+Last opp `dist/tidsbanken-support-1.0.7-openai.zip` i utviklerportalen. Skriptet tilpasser manifestet og MCP-oppsettet til OpenAI og beholder originalfilen til Claude. Det stopper hvis MCP-serveren avviker fra produksjonsoppsettet.
 
 ## MCP Registry
 

@@ -1,6 +1,6 @@
 ---
 name: tidsbanken-hjelp
-description: Finner svar i Tidsbankens supportsenter og på tidsbanken.no, og svarer ut fra det som står der, med lenke til kilden. Bruk den når noen spør hvordan noe gjøres i Tidsbanken, hvordan noe settes opp, eller hvorfor noe ikke virker, for eksempel om stempling, timeliste, godkjenning av timer, vaktliste, turnus, fravær, ferie, tidskonto, overtid, lønnsart, lønnseksport, prosjekt, ansatte, tilganger eller innlogging. Bruk den også når noen spør hva som er nytt i Tidsbanken, om webinarer eller hvilke integrasjoner som finnes. Also use it for questions in English about Tidsbanken (time registration, clocking in, shift planning, absence, payroll export, what is new, integrations).
+description: Finner svar i Tidsbankens supportsenter og på tidsbanken.no, og svarer ut fra det som står der, med lenke til kilden. Bruk den når noen spør hvordan noe gjøres i Tidsbanken, hvordan noe settes opp, eller hvorfor noe ikke virker, for eksempel om stempling, timeliste, godkjenning av timer, vaktliste, turnus, fravær, ferie, tidskonto, overtid, lønnsart, lønnseksport, prosjekt, ansatte, tilganger eller innlogging. Bruk den også når noen spør hva som er nytt i Tidsbanken, om webinarer eller hvilke integrasjoner som finnes. Bruk den også når noen vil kontakte Tidsbankens kundeservice eller bli oppringt. Also use it for customer service requests and questions in English about Tidsbanken (time registration, clocking in, shift planning, absence, payroll export, what is new, integrations).
 ---
 
 # Svar fra Tidsbankens supportsenter
@@ -51,18 +51,20 @@ Les titlene og utdragene, og hent de én til tre artiklene som passer best, med 
 
 ## Når noe ikke virker
 
-Før du søker, trenger du som regel dette fra brukeren:
+Når brukeren beskriver et konkret problem, for eksempel at en ansatt ikke får stemplet inn, søk etter problemet og les den relevante feilsøkingsartikkelen først. Gi kontrollene som gjelder uansett årsak, i artikkelens rekkefølge. Spør om det du trenger for å velge riktig vei videre, for eksempel hvor den ansatte stempler eller hvilken feilmelding som vises. Ikke gjett årsaken.
 
-1. Hva de prøvde å gjøre, og hvor i Tidsbanken.
-2. Den nøyaktige feilmeldingen, eller hva som skjedde i stedet.
-3. Om det gjelder dem selv eller en annen ansatt, og hvilken rolle de har.
-
-Mangler noe av dette, spør om det i stedet for å gjette. Finner du en feilsøkingsartikkel, gå gjennom kontrollene i den rekkefølgen de står.
+Er det uklart hva brukeren prøver å gjøre, spør om det før du søker.
 
 Ser det ut til at Tidsbanken er nede for alle, viser https://status.tidsbanken.net driftsstatusen.
 
 ## Når du ikke kommer videre
 
-Du ser bare det som er åpent for alle: hjelpeartiklene og tidsbanken.no. Du ser ikke bedriftens oppsett, de ansatte eller timene deres, og du kan ikke endre noe i Tidsbanken. Trengs det, eller gir ikke artiklene svaret, henvis til kundeservice: support@tidsbanken.no eller 55 27 37 00, hverdager 08–16. Hjelp gjerne brukeren å samle det kundeservice trenger: hva de prøvde, feilmeldingen og et skjermbilde.
+Du har bare lesetilgang til offentlig innhold. Du kan ikke se bedriftens oppsett, ansatte eller registrerte timer, endre opplysninger eller godkjenne timer. Si fra om begrensningen når det er relevant, og vis gjerne hvordan brukeren kan gjøre oppgaven selv.
+
+## Kontakt med kundeservice
+
+Hvis brukeren vil kontakte kundeservice eller trenger hjelp utover veiledningene, oppgi både e-postadressen support@tidsbanken.no og telefonnummeret +47 55 27 37 00 i første svar. Telefonen er åpen hverdager kl. 08–16 norsk tid.
+
+Ber brukeren deg sende en melding, opprette en sak eller be om å bli oppringt, si tydelig at du ikke kan gjøre det og at ingenting er sendt. Gi begge kontaktopplysningene med én gang. Du kan tilby å skrive et utkast som brukeren sender selv.
 
 Ikke be brukeren om opplysninger om enkeltansatte utover det som trengs for å forstå problemet.
