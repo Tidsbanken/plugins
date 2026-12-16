@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tidsbanken-support",
-  "version": "1.0.9",
+  "version": "1.0.10",
   "description": "Finn svar i Tidsbankens supportsenter og på tidsbanken.no: veiledninger, feilsøking, nyheter, webinarer og integrasjoner, med lenke til kilden.",
   "author": {
     "name": "Tidsbanken AS",
@@ -21,8 +21,6 @@
         "supportURL": "https://support.tidsbanken.net/contact",
         "privacyPolicyURL": "https://github.com/Tidsbanken/plugins/blob/master/plugins/tidsbanken-support/PRIVACY.md",
         "termsOfServiceURL": "https://github.com/Tidsbanken/plugins/blob/master/plugins/tidsbanken-support/TERMS.md",
-        "composerIcon": "./assets/icon.png",
-        "logo": "./assets/icon.png",
         "defaultPrompt": [
           "Hvordan overfører jeg ferie til nytt år i Tidsbanken?",
           "En ansatt får ikke stemplet inn. Hva kan være galt?",

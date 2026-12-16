@@ -7,6 +7,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 NAME = "tidsbanken-support"
 ENDPOINT = "https://api-support.tidsbanken.net/mcp"
+ICON = "assets/icon.png"
 
 
 def encode(data):
@@ -25,6 +26,8 @@ def submission_files(archive):
     del plugin["$schema"]
     openai = plugin["extensions"]["com.openai"]
     plugin.update(skills="./skills/", mcpServers="./.mcp.json", interface=openai.pop("interface"))
+    # The plugin folder holds one image, the icon Claude's directory reads, and no text that points to it.
+    plugin["interface"].update(composerIcon=f"./{ICON}", logo=f"./{ICON}")
     cases = openai["review"]["test_cases"]
     if len(cases["positive"]) < 5 or len(cases["negative"]) < 3:
         raise ValueError("Expected at least five positive and three negative review cases")
@@ -43,11 +46,9 @@ def submission_files(archive):
         ".codex-plugin/plugin.json": encode(plugin),
         ".mcp.json": encode({"mcpServers": servers}),
     }
-    for path in ("LICENSE", "TERMS.md", "PRIVACY.md", "assets/icon.png", "skills/tidsbanken-hjelp/SKILL.md"):
+    for path in ("LICENSE", "TERMS.md", "PRIVACY.md", "skills/tidsbanken-hjelp/SKILL.md"):
         files[path] = read(path)
-    for key in ("logo", "composerIcon"):
-        if plugin["interface"][key].removeprefix("./") not in files:
-            raise ValueError(f"Missing {key} in OpenAI package")
+    files[ICON] = read(".claude-plugin/icon.png")
     return files
 
 
